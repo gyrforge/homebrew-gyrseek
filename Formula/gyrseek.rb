@@ -6,23 +6,23 @@ class Gyrseek < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.4/gyrseek-v1.4.4-aarch64-apple-darwin.tar.gz"
-      sha256 "04e24f870997ece12a6b71db4315efc3798b330d823470944f8c6a88ce15ff1b"
+      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.5/gyrseek-v1.4.5-aarch64-apple-darwin.tar.gz"
+      sha256 "1917638a7d326820fc36944c63d80c5f7a8b3f19734006fdd8baa27248bf8930"
     end
     on_intel do
-      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.4/gyrseek-v1.4.4-x86_64-apple-darwin.tar.gz"
-      sha256 "4faa53e12108188ae54f7c369d542c08f0f30ac60f94f2fa93149ae7334272ff"
+      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.5/gyrseek-v1.4.5-x86_64-apple-darwin.tar.gz"
+      sha256 "f8aa602f23c4829c0654d77eaf8ee6d52b3a49a60669e26e59fe33708fa15344"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.4/gyrseek-v1.4.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "56f51d5a376fb27ac4e86831798bb6269722232c4176e63379b5b3c46e41ecc0"
+      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.5/gyrseek-v1.4.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "77471cd2327ad65745575a63903848f37ff8c7f3b52c163b4065c49f8418838c"
     end
     on_intel do
-      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.4/gyrseek-v1.4.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e49b451ebfaffed7e2c79834688bd2e2d1de8703523e6f7b4388479675a6b93"
+      url "https://github.com/gyrforge/gyrseek/releases/download/v1.4.5/gyrseek-v1.4.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e6778348a33eb47fc0d3f397127e8267d105174de9b164fa3fa60120fcfbe41a"
     end
   end
 
